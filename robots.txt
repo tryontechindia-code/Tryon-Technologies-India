@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tryontechindia-code.github.io/Tryon-Technologies-India/sitemap.xml

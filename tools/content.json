@@ -1,0 +1,1193 @@
+{
+ "products": [
+  {
+   "category": "cctv",
+   "code": "TRYON VISION · TV-D01",
+   "name": "VisionDome 360",
+   "desc": "Indoor dome-camera solution for offices, retail floors, reception areas and common spaces. Designed for discreet placement and integration into a compatible IP or DVR/NVR surveillance system.",
+   "bullets": [
+    "Indoor surveillance use",
+    "Ceiling-mount form factor",
+    "Model-specific resolution and lens options"
+   ],
+   "img": "dome-camera.webp",
+   "alt": "Indoor dome CCTV camera",
+   "slug": "visiondome-360",
+   "detail": {
+    "eyebrow": "Product Catalogue · CCTV CAMERA",
+    "overview": "An indoor dome-camera category for offices, retail floors, reception areas, corridors and shared spaces. The compact ceiling-mounted form can help keep the camera visually discreet while providing a suitable view of the area below.",
+    "ref": "Catalogue reference · TV-D01",
+    "features_title": "Key features and selection notes",
+    "features": [
+     "Dome-style housing for indoor installation",
+     "Ceiling mounting and viewing-angle planning",
+     "Compatible IP or analogue platform to be selected by system design",
+     "Resolution, lens, IR and analytics vary by exact manufacturer model"
+    ],
+    "meta": [
+     "Model-specific configuration",
+     "Compatibility check",
+     "Site-based selection"
+    ],
+    "note": "Specification note: Catalogue reference is for enquiry only. Final make, model, technical specifications, availability, pricing and compatibility must be confirmed against the manufacturer datasheet and site requirement.",
+    "infos": [
+     {
+      "title": "Typical applications",
+      "intro": "Common use cases for this product category include:",
+      "items": [
+       "Office reception and corridors",
+       "Retail floors and checkout areas",
+       "Common areas and indoor entrances"
+      ]
+     },
+     {
+      "title": "What to confirm before selection",
+      "intro": "The right configuration depends on the site and the connected system.",
+      "items": [
+       "Required field of view and camera placement",
+       "Lighting conditions and night-time requirements",
+       "IP or analogue recorder compatibility",
+       "Resolution, lens, IR range and any analytics needed"
+      ]
+     },
+     {
+      "title": "Installation and integration",
+      "intro": "A product should be selected as part of a complete system rather than in isolation.",
+      "items": [
+       "Check the site layout, cable route, mounting position and power requirements.",
+       "Confirm compatibility with the existing recorder, panel, network or management platform.",
+       "Test the installed device and document the final configuration before handover."
+      ]
+     }
+    ],
+    "cta_h": "Need help choosing the right model?",
+    "cta_p": "Share your site details, device count and existing system information. Tryon can help identify the specifications that need to be checked before procurement."
+   }
+  },
+  {
+   "category": "cctv",
+   "code": "TRYON VISION · TV-B02",
+   "name": "VisionGuard Bullet",
+   "desc": "Bullet-camera family for entrances, perimeter lines, parking areas and outdoor monitoring where a visible camera position is useful.",
+   "bullets": [
+    "Outdoor camera category",
+    "Mounting and weather rating vary by model",
+    "Compatible recorder to be confirmed"
+   ],
+   "img": "bullet-camera.webp",
+   "alt": "Outdoor bullet CCTV camera",
+   "slug": "visionguard-bullet",
+   "detail": {
+    "eyebrow": "Product Catalogue · OUTDOOR CCTV CAMERA",
+    "overview": "A visible bullet-camera category for building entrances, parking zones, perimeter lines, loading areas and outdoor monitoring. Final suitability depends on the selected camera’s environmental rating, mounting position and lighting conditions.",
+    "ref": "Catalogue reference · TV-B02",
+    "features_title": "Key features and selection notes",
+    "features": [
+     "Bullet-style camera form factor",
+     "Wall or pole mounting subject to site conditions",
+     "Weather and impact ratings vary by model",
+     "Lens, resolution, IR and analytics must be confirmed from the datasheet"
+    ],
+    "meta": [
+     "Model-specific configuration",
+     "Compatibility check",
+     "Site-based selection"
+    ],
+    "note": "Specification note: Catalogue reference is for enquiry only. Final make, model, technical specifications, availability, pricing and compatibility must be confirmed against the manufacturer datasheet and site requirement.",
+    "infos": [
+     {
+      "title": "Typical applications",
+      "intro": "Common use cases for this product category include:",
+      "items": [
+       "Building entrances and exits",
+       "Parking and loading areas",
+       "Perimeter and boundary monitoring"
+      ]
+     },
+     {
+      "title": "What to confirm before selection",
+      "intro": "The right configuration depends on the site and the connected system.",
+      "items": [
+       "Indoor/outdoor environmental conditions",
+       "Mounting height, angle and field of view",
+       "Weather rating and cable-entry protection",
+       "Night lighting, IR distance and recorder compatibility"
+      ]
+     },
+     {
+      "title": "Installation and integration",
+      "intro": "A product should be selected as part of a complete system rather than in isolation.",
+      "items": [
+       "Check the site layout, cable route, mounting position and power requirements.",
+       "Confirm compatibility with the existing recorder, panel, network or management platform.",
+       "Test the installed device and document the final configuration before handover."
+      ]
+     }
+    ],
+    "cta_h": "Need help choosing the right model?",
+    "cta_p": "Share your site details, device count and existing system information. Tryon can help identify the specifications that need to be checked before procurement."
+   }
+  },
+  {
+   "category": "cctv",
+   "code": "TRYON RECORD · TR-N03",
+   "name": "RecordVault NVR",
+   "desc": "Network video recording platform for IP-camera deployments. Channel count, throughput, storage bays and supported camera features depend on the selected model.",
+   "bullets": [
+    "IP camera recording",
+    "Centralised playback and monitoring",
+    "Storage sizing based on retention needs"
+   ],
+   "img": "nvr-recorder.webp",
+   "alt": "Network video recorder",
+   "slug": "recordvault-nvr",
+   "detail": {
+    "eyebrow": "Product Catalogue · NETWORK VIDEO RECORDER",
+    "overview": "A network video recording category for IP-camera deployments. It brings compatible cameras into a central recording and playback platform. Channel count, incoming bandwidth, storage bays and supported analytics are specific to the exact NVR model.",
+    "ref": "Catalogue reference · TR-N03",
+    "features_title": "Key features and selection notes",
+    "features": [
+     "IP camera recording and centralised playback",
+     "Remote monitoring subject to network and security configuration",
+     "Storage capacity planned around retention requirements",
+     "Channel count and throughput are model-dependent"
+    ],
+    "meta": [
+     "Model-specific configuration",
+     "Compatibility check",
+     "Site-based selection"
+    ],
+    "note": "Specification note: Catalogue reference is for enquiry only. Final make, model, technical specifications, availability, pricing and compatibility must be confirmed against the manufacturer datasheet and site requirement.",
+    "infos": [
+     {
+      "title": "Typical applications",
+      "intro": "Common use cases for this product category include:",
+      "items": [
+       "Small and medium business CCTV systems",
+       "Multi-camera retail and office sites",
+       "Centralised monitoring rooms"
+      ]
+     },
+     {
+      "title": "What to confirm before selection",
+      "intro": "The right configuration depends on the site and the connected system.",
+      "items": [
+       "Number of cameras and future expansion",
+       "Required recording retention in days",
+       "Camera resolution, frame rate and bitrate",
+       "Disk bays, supported HDD capacity and network bandwidth"
+      ]
+     },
+     {
+      "title": "Installation and integration",
+      "intro": "A product should be selected as part of a complete system rather than in isolation.",
+      "items": [
+       "Check the site layout, cable route, mounting position and power requirements.",
+       "Confirm compatibility with the existing recorder, panel, network or management platform.",
+       "Test the installed device and document the final configuration before handover."
+      ]
+     }
+    ],
+    "cta_h": "Need help choosing the right model?",
+    "cta_p": "Share your site details, device count and existing system information. Tryon can help identify the specifications that need to be checked before procurement."
+   }
+  },
+  {
+   "category": "network",
+   "code": "TRYON CONNECT · TC-P04",
+   "name": "PowerLink PoE Switch",
+   "desc": "PoE switching for compatible IP cameras and network devices, helping simplify power and data cabling in suitable installations.",
+   "bullets": [
+    "PoE / PoE+ options by model",
+    "Port count and power budget vary",
+    "Uplink and managed features by configuration"
+   ],
+   "img": "poe-switch.webp",
+   "alt": "Ethernet PoE network switch",
+   "slug": "powerlink-poe-switch",
+   "detail": {
+    "eyebrow": "Product Catalogue · NETWORK SWITCH",
+    "overview": "A Power over Ethernet switching category for compatible IP cameras, wireless access points, VoIP phones and other powered network devices. A suitable PoE switch can carry data and electrical power over one Ethernet cable, subject to device and switch compatibility.",
+    "ref": "Catalogue reference · TC-P04",
+    "features_title": "Key features and selection notes",
+    "features": [
+     "PoE / PoE+ capability depends on model",
+     "Port count and total PoE power budget vary",
+     "Managed and unmanaged options may be available",
+     "Uplink speed, VLAN and redundancy features are model-specific"
+    ],
+    "meta": [
+     "Model-specific configuration",
+     "Compatibility check",
+     "Site-based selection"
+    ],
+    "note": "Specification note: Catalogue reference is for enquiry only. Final make, model, technical specifications, availability, pricing and compatibility must be confirmed against the manufacturer datasheet and site requirement.",
+    "infos": [
+     {
+      "title": "Typical applications",
+      "intro": "Common use cases for this product category include:",
+      "items": [
+       "IP CCTV camera networks",
+       "Wireless access-point deployments",
+       "Small office and branch networks"
+      ]
+     },
+     {
+      "title": "What to confirm before selection",
+      "intro": "The right configuration depends on the site and the connected system.",
+      "items": [
+       "Total powered-device count",
+       "Per-port and overall PoE power budget",
+       "Uplink speed and fibre/copper requirements",
+       "Managed features, VLANs and installation environment"
+      ]
+     },
+     {
+      "title": "Installation and integration",
+      "intro": "A product should be selected as part of a complete system rather than in isolation.",
+      "items": [
+       "Check the site layout, cable route, mounting position and power requirements.",
+       "Confirm compatibility with the existing recorder, panel, network or management platform.",
+       "Test the installed device and document the final configuration before handover."
+      ]
+     }
+    ],
+    "cta_h": "Need help choosing the right model?",
+    "cta_p": "Share your site details, device count and existing system information. Tryon can help identify the specifications that need to be checked before procurement."
+   }
+  },
+  {
+   "category": "network",
+   "code": "TRYON CONNECT · TC-W05",
+   "name": "AirBridge Wi-Fi Router",
+   "desc": "Wireless router category for small offices, branches and business connectivity. Coverage, Wi-Fi generation, throughput and security features depend on the model and site conditions.",
+   "bullets": [
+    "Business and SOHO connectivity",
+    "Wireless and wired access",
+    "Site survey recommended for coverage"
+   ],
+   "img": "wifi-router.webp",
+   "alt": "Wireless Wi-Fi router",
+   "slug": "airbridge-wifi-router",
+   "detail": {
+    "eyebrow": "Product Catalogue · BUSINESS ROUTER",
+    "overview": "A business and SOHO router category for wired internet access, Wi-Fi distribution and branch connectivity. Actual coverage, throughput, security functions and concurrent-user capacity depend on the selected router and the building layout.",
+    "ref": "Catalogue reference · TC-W05",
+    "features_title": "Key features and selection notes",
+    "features": [
+     "Wired WAN/LAN connectivity",
+     "Wireless access according to selected Wi-Fi generation",
+     "Security, guest network and management features vary by model",
+     "Coverage should be planned around walls, interference and user density"
+    ],
+    "meta": [
+     "Model-specific configuration",
+     "Compatibility check",
+     "Site-based selection"
+    ],
+    "note": "Specification note: Catalogue reference is for enquiry only. Final make, model, technical specifications, availability, pricing and compatibility must be confirmed against the manufacturer datasheet and site requirement.",
+    "infos": [
+     {
+      "title": "Typical applications",
+      "intro": "Common use cases for this product category include:",
+      "items": [
+       "Small offices and shops",
+       "Branch internet connectivity",
+       "Basic wired and wireless business networks"
+      ]
+     },
+     {
+      "title": "What to confirm before selection",
+      "intro": "The right configuration depends on the site and the connected system.",
+      "items": [
+       "Internet connection type and speed",
+       "Number of wired and wireless users",
+       "Coverage area and wall/building layout",
+       "VPN, VLAN, guest Wi-Fi and security requirements"
+      ]
+     },
+     {
+      "title": "Installation and integration",
+      "intro": "A product should be selected as part of a complete system rather than in isolation.",
+      "items": [
+       "Check the site layout, cable route, mounting position and power requirements.",
+       "Confirm compatibility with the existing recorder, panel, network or management platform.",
+       "Test the installed device and document the final configuration before handover."
+      ]
+     }
+    ],
+    "cta_h": "Need help choosing the right model?",
+    "cta_p": "Share your site details, device count and existing system information. Tryon can help identify the specifications that need to be checked before procurement."
+   }
+  },
+  {
+   "category": "network",
+   "code": "TRYON RACK · TR-R06",
+   "name": "RackCore Network Cabinet",
+   "desc": "Rack and structured-cabling family for organised network equipment, patch panels, cable management and service access in IT rooms.",
+   "bullets": [
+    "Rack sizing based on equipment",
+    "Patch-panel and cable-management options",
+    "Ventilation and access planning"
+   ],
+   "img": "network-rack.webp",
+   "alt": "Structured network rack and patch panel",
+   "slug": "rackcore-network-cabinet",
+   "detail": {
+    "eyebrow": "Product Catalogue · NETWORK RACK",
+    "overview": "A network cabinet and rack category for organising switches, patch panels, routers, recording equipment, power distribution and cable management. Correct rack sizing improves access for maintenance, airflow and future expansion.",
+    "ref": "Catalogue reference · TR-R06",
+    "features_title": "Key features and selection notes",
+    "features": [
+     "Rack sizes and mounting formats vary",
+     "Patch panels and cable managers can be planned together",
+     "Ventilation, door type and load rating require selection",
+     "Power, earthing and cable-entry arrangements need site review"
+    ],
+    "meta": [
+     "Model-specific configuration",
+     "Compatibility check",
+     "Site-based selection"
+    ],
+    "note": "Specification note: Catalogue reference is for enquiry only. Final make, model, technical specifications, availability, pricing and compatibility must be confirmed against the manufacturer datasheet and site requirement.",
+    "infos": [
+     {
+      "title": "Typical applications",
+      "intro": "Common use cases for this product category include:",
+      "items": [
+       "IT rooms and server closets",
+       "CCTV recording and network racks",
+       "Office structured-cabling installations"
+      ]
+     },
+     {
+      "title": "What to confirm before selection",
+      "intro": "The right configuration depends on the site and the connected system.",
+      "items": [
+       "Equipment dimensions and total rack units",
+       "Depth, weight, ventilation and access needs",
+       "Patch panel count and cable management",
+       "Power distribution, earthing and cooling"
+      ]
+     },
+     {
+      "title": "Installation and integration",
+      "intro": "A product should be selected as part of a complete system rather than in isolation.",
+      "items": [
+       "Check the site layout, cable route, mounting position and power requirements.",
+       "Confirm compatibility with the existing recorder, panel, network or management platform.",
+       "Test the installed device and document the final configuration before handover."
+      ]
+     }
+    ],
+    "cta_h": "Need help choosing the right model?",
+    "cta_p": "Share your site details, device count and existing system information. Tryon can help identify the specifications that need to be checked before procurement."
+   }
+  },
+  {
+   "category": "access",
+   "code": "TRYON ACCESS · TA-A07",
+   "name": "AccessKey Bio Terminal",
+   "desc": "Biometric access-control category for managed entry points. Credential methods, capacity, integrations and compliance depend on the selected device.",
+   "bullets": [
+    "Entry management applications",
+    "Biometric / card options by model",
+    "Door hardware integration planning"
+   ],
+   "img": "biometric-terminal.webp",
+   "alt": "Biometric access control terminal",
+   "slug": "accesskey-bio-terminal",
+   "detail": {
+    "eyebrow": "Product Catalogue · ACCESS CONTROL",
+    "overview": "A biometric and credential-based access-control terminal category for managing entry to authorised areas. The exact credential methods, user capacity, event storage and software integration depend on the selected device and door hardware.",
+    "ref": "Catalogue reference · TA-A07",
+    "features_title": "Key features and selection notes",
+    "features": [
+     "Biometric and/or card credentials depending on model",
+     "Door lock, exit button and sensor integration planning",
+     "User capacity and event-log limits vary",
+     "Network, software and attendance integrations require compatibility checks"
+    ],
+    "meta": [
+     "Model-specific configuration",
+     "Compatibility check",
+     "Site-based selection"
+    ],
+    "note": "Specification note: Catalogue reference is for enquiry only. Final make, model, technical specifications, availability, pricing and compatibility must be confirmed against the manufacturer datasheet and site requirement.",
+    "infos": [
+     {
+      "title": "Typical applications",
+      "intro": "Common use cases for this product category include:",
+      "items": [
+       "Office and staff entry points",
+       "Restricted rooms and equipment areas",
+       "Small facilities with managed access"
+      ]
+     },
+     {
+      "title": "What to confirm before selection",
+      "intro": "The right configuration depends on the site and the connected system.",
+      "items": [
+       "Credential type and number of users",
+       "Door lock type and fail-safe/fail-secure requirement",
+       "Network and software integration needs",
+       "Power backup, exit and emergency release requirements"
+      ]
+     },
+     {
+      "title": "Installation and integration",
+      "intro": "A product should be selected as part of a complete system rather than in isolation.",
+      "items": [
+       "Check the site layout, cable route, mounting position and power requirements.",
+       "Confirm compatibility with the existing recorder, panel, network or management platform.",
+       "Test the installed device and document the final configuration before handover."
+      ]
+     }
+    ],
+    "cta_h": "Need help choosing the right model?",
+    "cta_p": "Share your site details, device count and existing system information. Tryon can help identify the specifications that need to be checked before procurement."
+   }
+  },
+  {
+   "category": "fire",
+   "code": "TRYON SAFE · TS-F08",
+   "name": "SafeAlert Fire Panel",
+   "desc": "Fire-alarm control-panel category for suitable detection and notification systems. Panel type, zone/loop capacity and device compatibility require a site-specific design.",
+   "bullets": [
+    "Conventional / addressable options",
+    "Detector and notification integration",
+    "Design to applicable local requirements"
+   ],
+   "img": "fire-alarm-panel.webp",
+   "alt": "Fire alarm control panel",
+   "slug": "safealert-fire-panel",
+   "detail": {
+    "eyebrow": "Product Catalogue · FIRE ALARM CONTROL PANEL",
+    "overview": "A fire-alarm control-panel category for receiving detector inputs, supervising system circuits and activating compatible notification devices. Panel type, zone or loop capacity and device compatibility must be selected through a site-specific design and applicable fire-safety requirements.",
+    "ref": "Catalogue reference · TS-F08",
+    "features_title": "Key features and selection notes",
+    "features": [
+     "Conventional or addressable panel options",
+     "Compatible smoke, heat and manual call-point devices",
+     "Notification and fault monitoring subject to panel design",
+     "Zone/loop capacity and networking vary by model"
+    ],
+    "meta": [
+     "Model-specific configuration",
+     "Compatibility check",
+     "Site-based selection"
+    ],
+    "note": "Specification note: Catalogue reference is for enquiry only. Final make, model, technical specifications, availability, pricing and compatibility must be confirmed against the manufacturer datasheet and site requirement.",
+    "infos": [
+     {
+      "title": "Typical applications",
+      "intro": "Common use cases for this product category include:",
+      "items": [
+       "Commercial buildings and offices",
+       "Retail and storage premises",
+       "Facilities requiring a designed fire alarm system"
+      ]
+     },
+     {
+      "title": "What to confirm before selection",
+      "intro": "The right configuration depends on the site and the connected system.",
+      "items": [
+       "Building layout, occupancy and applicable code",
+       "Conventional vs addressable system design",
+       "Device count, zones/loops and notification circuits",
+       "Approved device compatibility, standby power and testing"
+      ]
+     },
+     {
+      "title": "Installation and integration",
+      "intro": "A product should be selected as part of a complete system rather than in isolation.",
+      "items": [
+       "Check the site layout, cable route, mounting position and power requirements.",
+       "Confirm compatibility with the existing recorder, panel, network or management platform.",
+       "Test the installed device and document the final configuration before handover."
+      ]
+     }
+    ],
+    "cta_h": "Need help choosing the right model?",
+    "cta_p": "Share your site details, device count and existing system information. Tryon can help identify the specifications that need to be checked before procurement."
+   }
+  },
+  {
+   "category": "ids",
+   "code": "TRYON ALERT · TA-I09",
+   "name": "SecureZone IDS Panel",
+   "desc": "Intrusion detection control-panel category for monitored premises, with compatible detectors, keypads and alarm outputs selected to suit the site.",
+   "bullets": [
+    "Zone capacity depends on panel model",
+    "Wired / wireless options by system",
+    "Configuration and response logic require site design"
+   ],
+   "img": "fire-alarm-panel.webp",
+   "alt": "Intrusion detection alarm control panel",
+   "slug": "securezone-ids-panel",
+   "detail": {
+    "eyebrow": "Product Catalogue · INTRUSION DETECTION PANEL",
+    "overview": "An intrusion detection control-panel category for monitoring sensors and protected openings. The panel receives zone inputs, applies configured arming logic and operates compatible sirens or communication outputs. Zone capacity and communication options vary by manufacturer and model.",
+    "ref": "Catalogue reference · TA-I09",
+    "features_title": "Key features and selection notes",
+    "features": [
+     "Wired and wireless system options vary",
+     "Supports compatible keypads and detection inputs",
+     "Zone capacity and partitioning depend on model",
+     "Alarm outputs and remote notifications require configuration"
+    ],
+    "meta": [
+     "Model-specific configuration",
+     "Compatibility check",
+     "Site-based selection"
+    ],
+    "note": "Specification note: Catalogue reference is for enquiry only. Final make, model, technical specifications, availability, pricing and compatibility must be confirmed against the manufacturer datasheet and site requirement.",
+    "infos": [
+     {
+      "title": "Typical applications",
+      "intro": "Common use cases for this product category include:",
+      "items": [
+       "Retail premises and cash areas",
+       "Offices and restricted rooms",
+       "Warehouses and shuttered commercial sites"
+      ]
+     },
+     {
+      "title": "What to confirm before selection",
+      "intro": "The right configuration depends on the site and the connected system.",
+      "items": [
+       "Number and type of protected zones",
+       "PIR, magnetic, vibration or panic input requirements",
+       "Arming schedule, user permissions and keypad needs",
+       "Communication path, alarm response and backup power"
+      ]
+     },
+     {
+      "title": "Installation and integration",
+      "intro": "A product should be selected as part of a complete system rather than in isolation.",
+      "items": [
+       "Check the site layout, cable route, mounting position and power requirements.",
+       "Confirm compatibility with the existing recorder, panel, network or management platform.",
+       "Test the installed device and document the final configuration before handover."
+      ]
+     }
+    ],
+    "cta_h": "Need help choosing the right model?",
+    "cta_p": "Share your site details, device count and existing system information. Tryon can help identify the specifications that need to be checked before procurement."
+   }
+  },
+  {
+   "category": "ids",
+   "code": "TRYON ALERT · TA-I10",
+   "name": "MotionSense PIR Detector",
+   "desc": "Passive-infrared motion detector category for indoor intrusion detection in suitable rooms, corridors and restricted areas.",
+   "bullets": [
+    "Coverage depends on sensor model and placement",
+    "Pet immunity and sensitivity vary by model",
+    "Requires compatible alarm panel"
+   ],
+   "img": "access-control.webp",
+   "alt": "Motion detection sensor for intrusion alarm",
+   "slug": "motionsense-pir-detector",
+   "detail": {
+    "eyebrow": "Product Catalogue · IDS MOTION SENSOR",
+    "overview": "A passive-infrared motion detector category for detecting movement within a suitable indoor coverage area. Placement, sensitivity, field of view and immunity features depend on the exact sensor and the environment in which it is installed.",
+    "ref": "Catalogue reference · TA-I10",
+    "features_title": "Key features and selection notes",
+    "features": [
+     "PIR-based motion sensing category",
+     "Coverage and detection pattern vary by model",
+     "Pet immunity and sensitivity features are model-dependent",
+     "Requires a compatible panel input and correct placement"
+    ],
+    "meta": [
+     "Model-specific configuration",
+     "Compatibility check",
+     "Site-based selection"
+    ],
+    "note": "Specification note: Catalogue reference is for enquiry only. Final make, model, technical specifications, availability, pricing and compatibility must be confirmed against the manufacturer datasheet and site requirement.",
+    "infos": [
+     {
+      "title": "Typical applications",
+      "intro": "Common use cases for this product category include:",
+      "items": [
+       "Office rooms and corridors",
+       "Restricted storage or cash areas",
+       "Internal zones behind protected entry points"
+      ]
+     },
+     {
+      "title": "What to confirm before selection",
+      "intro": "The right configuration depends on the site and the connected system.",
+      "items": [
+       "Room size, layout and mounting height",
+       "Potential heat sources, airflow and obstructions",
+       "Pet immunity and sensitivity requirements",
+       "Panel compatibility, wiring and tamper supervision"
+      ]
+     },
+     {
+      "title": "Installation and integration",
+      "intro": "A product should be selected as part of a complete system rather than in isolation.",
+      "items": [
+       "Check the site layout, cable route, mounting position and power requirements.",
+       "Confirm compatibility with the existing recorder, panel, network or management platform.",
+       "Test the installed device and document the final configuration before handover."
+      ]
+     }
+    ],
+    "cta_h": "Need help choosing the right model?",
+    "cta_p": "Share your site details, device count and existing system information. Tryon can help identify the specifications that need to be checked before procurement."
+   }
+  },
+  {
+   "category": "ids",
+   "code": "TRYON ALERT · TA-I11",
+   "name": "EntryGuard Magnetic Contact",
+   "desc": "Magnetic contact sensor category for monitoring doors, shutters, cabinets and other protected openings.",
+   "bullets": [
+    "Surface / recessed types by model",
+    "Wired and wireless variants",
+    "Compatible panel input to be confirmed"
+   ],
+   "img": "access-control.webp",
+   "alt": "Magnetic door contact sensor",
+   "slug": "entryguard-magnetic-contact",
+   "detail": {
+    "eyebrow": "Product Catalogue · DOOR / SHUTTER CONTACT",
+    "overview": "A magnetic contact sensor category for monitoring whether a protected door, shutter, cabinet or other opening is open or closed. The contact is wired to a compatible intrusion panel input and should be selected for the opening type and installation environment.",
+    "ref": "Catalogue reference · TA-I11",
+    "features_title": "Key features and selection notes",
+    "features": [
+     "Surface and recessed types vary by model",
+     "Wired and wireless variants may be available",
+     "Gap tolerance and contact rating are model-specific",
+     "Panel input and tamper requirements must be checked"
+    ],
+    "meta": [
+     "Model-specific configuration",
+     "Compatibility check",
+     "Site-based selection"
+    ],
+    "note": "Specification note: Catalogue reference is for enquiry only. Final make, model, technical specifications, availability, pricing and compatibility must be confirmed against the manufacturer datasheet and site requirement.",
+    "infos": [
+     {
+      "title": "Typical applications",
+      "intro": "Common use cases for this product category include:",
+      "items": [
+       "Shop shutters and service doors",
+       "Office and warehouse entrances",
+       "Cabinets and protected equipment enclosures"
+      ]
+     },
+     {
+      "title": "What to confirm before selection",
+      "intro": "The right configuration depends on the site and the connected system.",
+      "items": [
+       "Opening material and movement",
+       "Mounting position and maximum contact gap",
+       "Wired route or wireless signal conditions",
+       "Panel zone type, tamper and cable protection"
+      ]
+     },
+     {
+      "title": "Installation and integration",
+      "intro": "A product should be selected as part of a complete system rather than in isolation.",
+      "items": [
+       "Check the site layout, cable route, mounting position and power requirements.",
+       "Confirm compatibility with the existing recorder, panel, network or management platform.",
+       "Test the installed device and document the final configuration before handover."
+      ]
+     }
+    ],
+    "cta_h": "Need help choosing the right model?",
+    "cta_p": "Share your site details, device count and existing system information. Tryon can help identify the specifications that need to be checked before procurement."
+   }
+  },
+  {
+   "category": "fire",
+   "code": "TRYON SAFE · TS-F12",
+   "name": "SmokeWatch Detector",
+   "desc": "Smoke-detection device category for compatible fire alarm systems. Detector type and placement depend on the building environment and design.",
+   "bullets": [
+    "Conventional / addressable options",
+    "Panel compatibility must be verified",
+    "Designed around applicable fire-safety requirements"
+   ],
+   "img": "fire-safety.webp",
+   "alt": "Fire detection smoke detector",
+   "slug": "smokewatch-detector",
+   "detail": {
+    "eyebrow": "Product Catalogue · FIRE DETECTION DEVICE",
+    "overview": "A smoke-detection device category for compatible fire alarm systems. Detector technology, spacing, environmental suitability and placement must be determined by the building use, ceiling conditions, panel compatibility and applicable fire-safety design requirements.",
+    "ref": "Catalogue reference · TS-F12",
+    "features_title": "Key features and selection notes",
+    "features": [
+     "Conventional and addressable device types vary",
+     "Panel compatibility must be verified",
+     "Detector selection depends on the environment",
+     "Placement and spacing require compliant design"
+    ],
+    "meta": [
+     "Model-specific configuration",
+     "Compatibility check",
+     "Site-based selection"
+    ],
+    "note": "Specification note: Catalogue reference is for enquiry only. Final make, model, technical specifications, availability, pricing and compatibility must be confirmed against the manufacturer datasheet and site requirement.",
+    "infos": [
+     {
+      "title": "Typical applications",
+      "intro": "Common use cases for this product category include:",
+      "items": [
+       "Office and commercial interiors",
+       "Suitable corridors and common areas",
+       "Facilities requiring a designed fire alarm system"
+      ]
+     },
+     {
+      "title": "What to confirm before selection",
+      "intro": "The right configuration depends on the site and the connected system.",
+      "items": [
+       "Building occupancy and room use",
+       "Dust, steam, airflow and nuisance-alarm risks",
+       "Panel type and compatible detector base",
+       "Applicable standards, spacing and maintenance access"
+      ]
+     },
+     {
+      "title": "Installation and integration",
+      "intro": "A product should be selected as part of a complete system rather than in isolation.",
+      "items": [
+       "Check the site layout, cable route, mounting position and power requirements.",
+       "Confirm compatibility with the existing recorder, panel, network or management platform.",
+       "Test the installed device and document the final configuration before handover."
+      ]
+     }
+    ],
+    "cta_h": "Need help choosing the right model?",
+    "cta_p": "Share your site details, device count and existing system information. Tryon can help identify the specifications that need to be checked before procurement."
+   }
+  },
+  {
+   "category": "fire",
+   "code": "TRYON SAFE · TS-F13",
+   "name": "AlertPoint Manual Call Point",
+   "desc": "Manual alarm activation device category for suitable fire detection and alarm installations, selected to match the panel and local code requirements.",
+   "bullets": [
+    "Manual alarm initiation",
+    "Resettable / glass element options",
+    "System compatibility to be confirmed"
+   ],
+   "img": "fire-safety.webp",
+   "alt": "Manual fire alarm call point",
+   "slug": "alertpoint-manual-call-point",
+   "detail": {
+    "eyebrow": "Product Catalogue · MANUAL FIRE ALARM DEVICE",
+    "overview": "A manual call-point category that allows a person to initiate a fire alarm signal. The device must be compatible with the selected panel and installed at suitable locations in accordance with the building’s fire-safety design and local requirements.",
+    "ref": "Catalogue reference · TS-F13",
+    "features_title": "Key features and selection notes",
+    "features": [
+     "Manual alarm initiation device category",
+     "Resettable and break-glass types vary",
+     "Conventional/addressable compatibility must be confirmed",
+     "Mounting and signage follow the approved site design"
+    ],
+    "meta": [
+     "Model-specific configuration",
+     "Compatibility check",
+     "Site-based selection"
+    ],
+    "note": "Specification note: Catalogue reference is for enquiry only. Final make, model, technical specifications, availability, pricing and compatibility must be confirmed against the manufacturer datasheet and site requirement.",
+    "infos": [
+     {
+      "title": "Typical applications",
+      "intro": "Common use cases for this product category include:",
+      "items": [
+       "Building escape routes",
+       "Suitable exit and circulation points",
+       "Commercial fire alarm installations"
+      ]
+     },
+     {
+      "title": "What to confirm before selection",
+      "intro": "The right configuration depends on the site and the connected system.",
+      "items": [
+       "Panel and circuit compatibility",
+       "Device type and reset method",
+       "Location, mounting and visibility",
+       "Applicable local fire-safety rules and inspection needs"
+      ]
+     },
+     {
+      "title": "Installation and integration",
+      "intro": "A product should be selected as part of a complete system rather than in isolation.",
+      "items": [
+       "Check the site layout, cable route, mounting position and power requirements.",
+       "Confirm compatibility with the existing recorder, panel, network or management platform.",
+       "Test the installed device and document the final configuration before handover."
+      ]
+     }
+    ],
+    "cta_h": "Need help choosing the right model?",
+    "cta_p": "Share your site details, device count and existing system information. Tryon can help identify the specifications that need to be checked before procurement."
+   }
+  },
+  {
+   "category": "network",
+   "code": "TRYON CONNECT · TC-A14",
+   "name": "AirMesh Wireless Access Point",
+   "desc": "Wireless access-point category for extending managed Wi-Fi coverage in offices, retail spaces and multi-room environments.",
+   "bullets": [
+    "Ceiling / wall mount options",
+    "Wi-Fi standard and capacity vary by model",
+    "Coverage planning recommended"
+   ],
+   "img": "wireless-access-point.webp",
+   "alt": "Business wireless network access point",
+   "slug": "airmesh-wireless-access-point",
+   "detail": {
+    "eyebrow": "Product Catalogue · WIRELESS ACCESS POINT",
+    "overview": "A wireless access-point category for extending managed Wi-Fi coverage across offices, retail spaces and multi-room environments. Coverage and capacity depend on the selected Wi-Fi standard, radio configuration, building materials, interference and connected-user density.",
+    "ref": "Catalogue reference · TC-A14",
+    "features_title": "Key features and selection notes",
+    "features": [
+     "Ceiling and wall mounting options vary",
+     "Wi-Fi generation, radio bands and capacity are model-specific",
+     "PoE power may be supported on selected models",
+     "Centralised management and roaming depend on platform"
+    ],
+    "meta": [
+     "Model-specific configuration",
+     "Compatibility check",
+     "Site-based selection"
+    ],
+    "note": "Specification note: Catalogue reference is for enquiry only. Final make, model, technical specifications, availability, pricing and compatibility must be confirmed against the manufacturer datasheet and site requirement.",
+    "infos": [
+     {
+      "title": "Typical applications",
+      "intro": "Common use cases for this product category include:",
+      "items": [
+       "Offices and meeting rooms",
+       "Retail floors and customer areas",
+       "Multi-room and branch wireless coverage"
+      ]
+     },
+     {
+      "title": "What to confirm before selection",
+      "intro": "The right configuration depends on the site and the connected system.",
+      "items": [
+       "Floor plan and expected coverage area",
+       "Concurrent users and device density",
+       "Wi-Fi standard, PoE and uplink needs",
+       "Guest network, VLAN, roaming and management requirements"
+      ]
+     },
+     {
+      "title": "Installation and integration",
+      "intro": "A product should be selected as part of a complete system rather than in isolation.",
+      "items": [
+       "Check the site layout, cable route, mounting position and power requirements.",
+       "Confirm compatibility with the existing recorder, panel, network or management platform.",
+       "Test the installed device and document the final configuration before handover."
+      ]
+     }
+    ],
+    "cta_h": "Need help choosing the right model?",
+    "cta_p": "Share your site details, device count and existing system information. Tryon can help identify the specifications that need to be checked before procurement."
+   }
+  }
+ ],
+ "services": [
+  {
+   "slug": "software",
+   "eyebrow": "Software Development",
+   "title": "Digital products built around your workflow.",
+   "lead": "Software engineering & digital products — professional technology work presented with a clear, business-focused approach.",
+   "img": "business-website.webp",
+   "cap_b": "Software engineering & digital products",
+   "cap_s": "Illustrative technology visual • Not a Tryon client/project photograph",
+   "kicker": "How Tryon can help",
+   "h3": "Websites, portals and custom applications",
+   "p": "From a professional corporate website to a custom internal system, we focus on usability, responsive design, clean architecture and maintainable delivery.",
+   "items": [
+    "Corporate & business websites",
+    "Web portals and dashboards",
+    "Custom business applications",
+    "Database-driven systems",
+    "API and third-party integrations",
+    "Responsive UI development",
+    "Maintenance and enhancements",
+    "Digital transformation projects"
+   ],
+   "meta": [
+    "Requirement Analysis",
+    "Professional Implementation",
+    "Ongoing Support"
+   ],
+   "note": "Our approach: understand the requirement, recommend a practical solution, implement it carefully and keep the system supportable for the long term.",
+   "mail": "Software%20Service%20Enquiry"
+  },
+  {
+   "slug": "ai",
+   "eyebrow": "AI & Intelligent Solutions",
+   "title": "Use AI where it creates real business value.",
+   "lead": "AI workflows & intelligent automation — professional technology work presented with a clear, business-focused approach.",
+   "img": "monitoring-control-room.webp",
+   "cap_b": "AI workflows & intelligent automation",
+   "cap_s": "Illustrative technology visual • Not a Tryon client/project photograph",
+   "kicker": "How Tryon can help",
+   "h3": "What we can help with",
+   "p": "AI should solve a business problem, not simply be added for appearance. We can help shape AI-enabled workflows and applications around your operational needs.",
+   "items": [
+    "AI-enabled business workflows",
+    "Intelligent document and data processing",
+    "AI-assisted customer and internal tools",
+    "Automation of repetitive tasks",
+    "Data-driven reporting concepts",
+    "AI integration into existing software",
+    "Proof-of-concept planning",
+    "Technology consulting and roadmap"
+   ],
+   "meta": [
+    "Requirement Analysis",
+    "Professional Implementation",
+    "Ongoing Support"
+   ],
+   "note": "Our approach: understand the requirement, recommend a practical solution, implement it carefully and keep the system supportable for the long term.",
+   "mail": "Ai%20Service%20Enquiry"
+  },
+  {
+   "slug": "network",
+   "eyebrow": "Network & IT Infrastructure",
+   "title": "Build an IT environment people can depend on.",
+   "lead": "Network, servers & IT infrastructure — professional technology work presented with a clear, business-focused approach.",
+   "img": "network-rack.webp",
+   "cap_b": "Network, servers & IT infrastructure",
+   "cap_s": "Illustrative technology visual • Not a Tryon client/project photograph",
+   "kicker": "How Tryon can help",
+   "h3": "Infrastructure planning and support",
+   "p": "Reliable connectivity is the foundation of modern business. We can help plan, deploy, troubleshoot and maintain core IT infrastructure.",
+   "items": [
+    "LAN / WAN setup",
+    "Wi-Fi planning and deployment",
+    "Router and switch configuration",
+    "Server and endpoint support",
+    "Structured connectivity planning",
+    "Network troubleshooting",
+    "Infrastructure health checks",
+    "Ongoing maintenance"
+   ],
+   "meta": [
+    "Requirement Analysis",
+    "Professional Implementation",
+    "Ongoing Support"
+   ],
+   "note": "Our approach: understand the requirement, recommend a practical solution, implement it carefully and keep the system supportable for the long term.",
+   "mail": "Network%20Service%20Enquiry"
+  },
+  {
+   "slug": "cyber",
+   "eyebrow": "Cybersecurity",
+   "title": "Protect systems, data and business continuity.",
+   "lead": "Cybersecurity & data protection — professional technology work presented with a clear, business-focused approach.",
+   "img": "hero-control-room.webp",
+   "cap_b": "Cybersecurity & data protection",
+   "cap_s": "Illustrative technology visual • Not a Tryon client/project photograph",
+   "kicker": "How Tryon can help",
+   "h3": "Practical security for business environments",
+   "p": "Security is an ongoing process. Our approach focuses on reducing avoidable exposure and improving the resilience of business technology.",
+   "items": [
+    "Basic security assessment",
+    "System and endpoint hardening",
+    "Access and account controls",
+    "Backup and recovery planning",
+    "Network security guidance",
+    "Security awareness guidance",
+    "Monitoring concepts",
+    "Security improvement roadmap"
+   ],
+   "meta": [
+    "Requirement Analysis",
+    "Professional Implementation",
+    "Ongoing Support"
+   ],
+   "note": "Our approach: understand the requirement, recommend a practical solution, implement it carefully and keep the system supportable for the long term.",
+   "mail": "Cyber%20Service%20Enquiry"
+  },
+  {
+   "slug": "cctv",
+   "eyebrow": "CCTV & Surveillance",
+   "title": "See more. Protect what matters.",
+   "lead": "CCTV surveillance & monitoring — professional technology work presented with a clear, business-focused approach.",
+   "img": "retail-cctv.webp",
+   "cap_b": "CCTV surveillance & monitoring",
+   "cap_s": "Illustrative technology visual • Not a Tryon client/project photograph",
+   "kicker": "How Tryon can help",
+   "h3": "End-to-end surveillance solutions",
+   "p": "Professional surveillance planning and installation for offices, commercial spaces, institutions, homes and operational environments.",
+   "items": [
+    "Site survey and camera planning",
+    "Indoor and outdoor cameras",
+    "DVR / NVR setup",
+    "IP camera networking",
+    "Remote mobile viewing",
+    "Recording and storage planning",
+    "Troubleshooting and maintenance",
+    "System upgrades and expansion"
+   ],
+   "meta": [
+    "Requirement Analysis",
+    "Professional Implementation",
+    "Ongoing Support"
+   ],
+   "note": "Our approach: understand the requirement, recommend a practical solution, implement it carefully and keep the system supportable for the long term.",
+   "mail": "Cctv%20Service%20Enquiry"
+  },
+  {
+   "slug": "security",
+   "eyebrow": "Integrated Security & Life Safety",
+   "title": "Detect risks early. Protect people, premises and operations.",
+   "lead": "Intrusion Detection Systems (IDS), fire alarm, access control and alarm integration planned around the site, operating hours and safety requirements.",
+   "img": "fire-safety.webp",
+   "cap_b": "Integrated security and fire-safety systems",
+   "cap_s": "Illustrative technology visual • Not a Tryon client/project photograph",
+   "kicker": "How Tryon can help",
+   "h3": "Security systems designed around the premises",
+   "p": "We help assess the protected areas, entry points, operating routines and alarm requirements before recommending compatible equipment and installation scope.",
+   "items": [
+    "Intrusion detection control panels and keypads",
+    "PIR / motion detectors and door or shutter contacts",
+    "Panic, vibration and other suitable alarm inputs",
+    "Conventional and addressable fire alarm options",
+    "Smoke / heat detection and manual call points",
+    "Access control and entry-point integration",
+    "Alarm testing, handover and user orientation",
+    "Preventive maintenance and troubleshooting"
+   ],
+   "meta": [
+    "Site Assessment",
+    "BOQ & Compatibility",
+    "Installation & Testing",
+    "Maintenance"
+   ],
+   "note": "Important: final equipment selection, detector spacing, zone design and compliance must be validated against the site and applicable local standards. No one-size-fits-all safety design is assumed.",
+   "mail": "IDS%20and%20Fire%20Safety%20Enquiry"
+  },
+  {
+   "slug": "cloud",
+   "eyebrow": "Cloud Services",
+   "title": "Flexible technology with better operational access.",
+   "lead": "Cloud, backup & business continuity — professional technology work presented with a clear, business-focused approach.",
+   "img": "structured-network.webp",
+   "cap_b": "Cloud, backup & business continuity",
+   "cap_s": "Illustrative technology visual • Not a Tryon client/project photograph",
+   "kicker": "How Tryon can help",
+   "h3": "Cloud, backup and access support",
+   "p": "We help businesses evaluate cloud requirements and improve how applications, data and users access technology resources.",
+   "items": [
+    "Cloud readiness assessment",
+    "Migration planning",
+    "Cloud application support",
+    "Backup and storage planning",
+    "Access and user management",
+    "Operational support",
+    "Cost and resource review",
+    "Business continuity planning"
+   ],
+   "meta": [
+    "Requirement Analysis",
+    "Professional Implementation",
+    "Ongoing Support"
+   ],
+   "note": "Our approach: understand the requirement, recommend a practical solution, implement it carefully and keep the system supportable for the long term.",
+   "mail": "Cloud%20Service%20Enquiry"
+  },
+  {
+   "slug": "iot",
+   "eyebrow": "IoT & Automation",
+   "title": "Connect devices. Automate repetitive work.",
+   "lead": "IoT, sensors & connected operations — professional technology work presented with a clear, business-focused approach.",
+   "img": "wireless-access-point.webp",
+   "cap_b": "IoT, sensors & connected operations",
+   "cap_s": "Illustrative technology visual • Not a Tryon client/project photograph",
+   "kicker": "How Tryon can help",
+   "h3": "Smart technology for operational visibility",
+   "p": "IoT and automation can help organizations collect information, monitor environments and reduce repetitive manual steps.",
+   "items": [
+    "Connected device concepts",
+    "Monitoring dashboards",
+    "Sensor and data workflows",
+    "Automation planning",
+    "Device-to-system integration",
+    "Alerts and notifications",
+    "Operational visibility",
+    "Proof-of-concept projects"
+   ],
+   "meta": [
+    "Requirement Analysis",
+    "Professional Implementation",
+    "Ongoing Support"
+   ],
+   "note": "Our approach: understand the requirement, recommend a practical solution, implement it carefully and keep the system supportable for the long term.",
+   "mail": "Iot%20Service%20Enquiry"
+  },
+  {
+   "slug": "consulting",
+   "eyebrow": "IT Consulting",
+   "title": "Choose the right technology before you invest.",
+   "lead": "Technology planning & consulting — professional technology work presented with a clear, business-focused approach.",
+   "img": "business-website.webp",
+   "cap_b": "Technology planning & consulting",
+   "cap_s": "Illustrative technology visual • Not a Tryon client/project photograph",
+   "kicker": "How Tryon can help",
+   "h3": "Assessment, planning and transformation guidance",
+   "p": "We help businesses clarify technology priorities, compare practical options and plan implementation in a structured way.",
+   "items": [
+    "Technology requirement assessment",
+    "IT infrastructure planning",
+    "Digital transformation roadmap",
+    "Software solution planning",
+    "Security improvement planning",
+    "Cloud adoption guidance",
+    "Vendor / technology evaluation",
+    "Implementation roadmap"
+   ],
+   "meta": [
+    "Requirement Analysis",
+    "Professional Implementation",
+    "Ongoing Support"
+   ],
+   "note": "Our approach: understand the requirement, recommend a practical solution, implement it carefully and keep the system supportable for the long term.",
+   "mail": "Consulting%20Service%20Enquiry"
+  },
+  {
+   "slug": "support",
+   "eyebrow": "IT Support & AMC",
+   "title": "Technology support that keeps business moving.",
+   "lead": "IT support, maintenance & AMC — professional technology work presented with a clear, business-focused approach.",
+   "img": "network-maintenance.webp",
+   "cap_b": "IT support, maintenance & AMC",
+   "cap_s": "Illustrative technology visual • Not a Tryon client/project photograph",
+   "kicker": "How Tryon can help",
+   "h3": "Maintenance and technical support",
+   "p": "Structured support helps businesses reduce avoidable downtime and keep day-to-day technology operations stable.",
+   "items": [
+    "Desktop and workstation support",
+    "Network troubleshooting",
+    "Server and infrastructure support",
+    "Preventive maintenance",
+    "CCTV support",
+    "Hardware and software troubleshooting",
+    "Periodic technology health checks",
+    "AMC / recurring support coordination"
+   ],
+   "meta": [
+    "Requirement Analysis",
+    "Professional Implementation",
+    "Ongoing Support"
+   ],
+   "note": "Our approach: understand the requirement, recommend a practical solution, implement it carefully and keep the system supportable for the long term.",
+   "mail": "Support%20Service%20Enquiry"
+  }
+ ]
+}
